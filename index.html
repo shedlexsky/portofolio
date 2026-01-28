@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-list">
+            <li><a href="#">Noa</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="profile">
+        <div class="profile-pic">
+            <img src="IMG_7768.jpg" alt="Profile Picture">
+        </div>
+        <div class="profile-info">
+            <h1>Hi, I'm Noa</h1>
+            <p>hey, i barely code nowadays which idk why but i still enjoy coding nevertheless,
+                i mostly play instruments more than coding but coding is still fun to do.
+                i enjoy playing basketball as being my other hobbies, i try to learn new things about everything by just doing it. the more i do things i do not know the more things i learn about it, the only fun thing about life for me.
+            </p>
+            <div class="social-icons">
+                <a href="#" onclick="copyToClipboard('9fek')">
+                    <img src="discord.png" alt="Discord" class="social-icon">
+                </a>
+                <a href="https://www.tiktok.com/@9rigin" target="_blank">
+                    <img src="tik-tok.png   " alt="TikTok" class="social-icon">
+                </a>
+                <a href="https://www.instagram.com/@4rigin" target="_blank">
+                    <img src="instagram.png" alt="Instagram" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Discord username "' + text + '" copied to clipboard!');
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
